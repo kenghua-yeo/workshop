@@ -7,7 +7,7 @@ metadata:
 type: Opaque
 stringData:
   # OpenShift best practice: Keep your API keys out of plain-text deployment configs
-  OPENAI_API_KEY: "REPLACE_WITH_YOUR_OPENROUTER_API_KEY"
+  OPENAI_API_KEY: "sk-or-v1-"
 ---
 apiVersion: apps/v1
 kind: Deployment

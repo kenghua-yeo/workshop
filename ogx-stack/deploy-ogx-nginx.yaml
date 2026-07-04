@@ -7,9 +7,9 @@ metadata:
 type: Opaque
 stringData:
   # Upstream model key
-  OPENAI_API_KEY: "sk-or-v1-xxx"
+  OPENAI_API_KEY: "sk-or-v1-"
   # The secret token your client applications must use to access this proxy
-  INBOUND_ACCESS_TOKEN: "your-super-secure-custom-token-here"
+  INBOUND_ACCESS_TOKEN: "sk-or-v1-0123456789"
 ---
 apiVersion: v1
 kind: ConfigMap
